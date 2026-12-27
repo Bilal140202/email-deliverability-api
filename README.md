@@ -2,8 +2,8 @@
 
 Fast, deterministic REST API for **email syntax & typo checking**, **disposable/temp-mail domain blocking**, **live DNS MX verification**, and **SPF/DMARC 0–100 deliverability scoring**.
 
-- **Live Landing Page & Demo:** https://150.230.147.241.sslip.io/email-intel/
-- **Swagger / OpenAPI Docs:** https://150.230.147.241.sslip.io/email-intel/docs
+- **Live Landing Page & Demo:** https://api.ansaribilal.com/email-intel/
+- **Swagger / OpenAPI Docs:** https://api.ansaribilal.com/email-intel/docs
 - **Author:** Bilal Ansari ([ansaribilal.com](https://ansaribilal.com) · [GitHub](https://github.com/Bilal140202))
 
 ## Endpoints
