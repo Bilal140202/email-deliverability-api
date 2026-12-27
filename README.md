@@ -13,3 +13,6 @@ Fast, deterministic REST API for **email syntax & typo checking**, **disposable/
 | `POST` | `/v1/domain-deliverability` | MX, SPF (`v=spf1`), DMARC (`_dmarc`), and 0–100 deliverability score |
 | `POST` | `/v1/bulk-validate` | Validate up to 25 emails in a single request |
 | `GET` | `/health` | Health check |
+
+## Self-Host All 3 APIs (No Monthly Fees)
+Deploy all 3 FastAPI microservices on your own VPS in 60 seconds: **[Get the 3-in-1 Docker Starter Kit ($29)](https://nickscreativehub.gumroad.com/l/self-hosted-api-suite)**
