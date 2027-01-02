@@ -1,18 +1,21 @@
-# Email & Domain Deliverability API
+# Email & Domain Deliverability API (v1.1)
 
-Fast, deterministic REST API for **email syntax & typo checking**, **disposable/temp-mail domain blocking**, **live DNS MX verification**, and **SPF/DMARC 0–100 deliverability scoring**.
+[![AI Ready](https://api.ansaribilal.com/badge/ai-readiness?url=https://api.ansaribilal.com/)](https://api.ansaribilal.com/email-intel/)
 
-- **Live Landing Page & Demo:** https://api.ansaribilal.com/email-intel/
-- **Swagger / OpenAPI Docs:** https://api.ansaribilal.com/email-intel/docs
-- **Author:** Bilal Ansari ([ansaribilal.com](https://ansaribilal.com) · [GitHub](https://github.com/Bilal140202))
+Validate emails, block disposable temp-mail signups, catch Gmail/Outlook typos, verify cached async MX records, parse DMARC policy enforcement, and return consistent 0–100 deliverability & risk scores.
 
-## Endpoints
-| Method | Path | Description |
-| --- | --- | --- |
-| `POST` | `/v1/validate-email` | Syntax, typo suggestion, disposable check, role account flag, MX records & score |
-| `POST` | `/v1/domain-deliverability` | MX, SPF (`v=spf1`), DMARC (`_dmarc`), and 0–100 deliverability score |
-| `POST` | `/v1/bulk-validate` | Validate up to 25 emails in a single request |
-| `GET` | `/health` | Health check |
+- **Live Playground (Zero Signup):** https://api.ansaribilal.com/email-intel/
+- **Interactive Swagger Docs:** https://api.ansaribilal.com/email-intel/docs
+- **OpenAPI 3.0 Spec:** https://api.ansaribilal.com/email-intel/openapi.json
+- **MCP Server (Zero Key):** https://github.com/Bilal140202/ansaribilal-mcp
+- **Self-Host All 4 APIs ($29 one-time):** https://nickscreativehub.gumroad.com/l/self-hosted-api-suite
 
-## Self-Host All 3 APIs (No Monthly Fees)
-Deploy all 3 FastAPI microservices on your own VPS in 60 seconds: **[Get the 3-in-1 Docker Starter Kit ($29)](https://nickscreativehub.gumroad.com/l/self-hosted-api-suite)**
+## Quickstart
+
+```bash
+curl -X POST "https://api.ansaribilal.com/email-intel/demo/validate" \
+  -H "Content-Type: application/json" \
+  -d '{"email": "test@mailinator.com"}'
+```
+
+Built by [Bilal Ansari](https://ansaribilal.com) · Hub: [api.ansaribilal.com](https://api.ansaribilal.com/)
